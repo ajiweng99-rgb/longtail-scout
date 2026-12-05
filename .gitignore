@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets — NEVER commit a real API key
+.env
+.env.local
+
+# Generated run data (cache, watchlist state, reports)
+data/
+!.gitkeep
+
+# Demo video build artifacts
+demo/
+*.mp4
+*.mov
